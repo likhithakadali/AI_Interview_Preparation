@@ -1,3 +1,4 @@
+
 # AI Interview Preparation System
 
 ## Project Overview
@@ -236,3 +237,6 @@ README.md
 ## Further Documentation
 
 Start with [docs/backend-architecture.md](docs/backend-architecture.md), [docs/api.md](docs/api.md), [docs/realtime-api.md](docs/realtime-api.md), [docs/ai-architecture.md](docs/ai-architecture.md), [docs/database.md](docs/database.md), [docs/security.md](docs/security.md), and [docs/frontend-integration-contract.md](docs/frontend-integration-contract.md).
+=======
+# AI_Interview_Preparation
+>>>>>>> a7ff663df465bdc8a67e696b4cbec08a8d078cd9
